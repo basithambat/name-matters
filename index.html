@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>name-matters — we sort out all the name matters for your brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="content">
+      <header class="header">
+        <h1 class="title">name-matters</h1>
+        <p class="tagline">
+          we sort out all the <em>name matters</em> for your brand
+        </p>
+      </header>
+
+      <figure class="illustration">
+        <img
+          id="hero-image"
+          src="hero.png"
+          alt="Cartoon: sign painter spelling 'Psychotherapist' incorrectly; therapist says 'Psychotherapist is one word, damn it! One word.'"
+          width="418"
+          height="410"
+        />
+        <p class="img-placeholder" aria-hidden="true">Image: export from Figma (frame “image 1”) as PNG → save as <code>hero.png</code> here.</p>
+      </figure>
+      <script>
+        (function() {
+          var img = document.getElementById('hero-image');
+          var placeholder = document.querySelector('.img-placeholder');
+          var figmaAsset = 'http://localhost:3845/assets/7eaf7eb01893f9cfb345620035fd25adfa636a53.png';
+          img.onerror = function() {
+            if (this.src.indexOf('3845') === -1) {
+              this.src = figmaAsset;
+            } else {
+              this.style.display = 'none';
+              if (placeholder) placeholder.classList.add('is-visible');
+            }
+          };
+        })();
+      </script>
+
+      <a href="mailto:hello@name-matters.com?subject=Name%20matters%20for%20my%20brand" class="cta">
+        Contact if name matters for your brand
+      </a>
+    </div>
+  </main>
+</body>
+</html>
